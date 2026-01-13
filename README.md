@@ -1,50 +1,39 @@
-# Welcome to your Expo app 👋
+App Helia Completo
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+🛠 1. Configuração do Ambiente
+[x] Iniciar novo projeto Expo/React Native.
 
-## Get started
+[x] Limpar estrutura inicial: pnpm run reset-project.
 
-1. Install dependencies
+[x] Instalar dependências básicas
 
-   ```bash
-   npm install
-   ```
+🏠 2. Estrutura de Navegação Inicial
+[x] Criar a página principal (index.tsx).
 
-2. Start the app
+[x] Configurar ícones do Phosphor Icons no menu inferior.
 
-   ```bash
-   npx expo start
-   ```
+🔐 3. Autenticação (Login & Signup)
+[x] Criar pasta (auth) dentro de app/ para agrupar as rotas de acesso.
 
-In the output, you'll find options to open the app in a
+[] Tela de Login: Criar app/(auth)/login.tsx com campos de e-mail e senha.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+[ ] Tela de Cadastro: Criar app/(auth)/signup.tsx.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+[ ] Configurar lógica de validação simples ou integração com Firebase/Supabase.
 
-## Get a fresh project
+📂 4. Reestruturação do Fluxo de Entrada
+Para garantir que o app sempre decida se o usuário vai para o Login ou para a Home:
 
-When you're ready, run:
+[ ] Layout de Entrada: Criar um \_layout.tsx dentro da raiz da pasta app para gerenciar o estado de autenticação (AuthGuard).
 
-```bash
-npm run reset-project
-```
+[ ] Ponto de Partida: Configurar o app/index.tsx como a tela de "Splah" ou "Boas-vindas" que redireciona o usuário.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+[ ] Organização de Pastas:
 
-## Learn more
+app/(auth)/: Telas de pré-login.
 
-To learn more about developing your project with Expo, look at the following resources:
+app/(tabs)/: Telas principais após o login.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Bibliotecas Usadas
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Icons : https://phosphoricons.com/
